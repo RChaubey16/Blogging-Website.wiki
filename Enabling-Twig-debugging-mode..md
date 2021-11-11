@@ -5,3 +5,6 @@
   4. Open the services.yml file and locate 'twig.config'.
   5. Set debug to true.
   6. Clear the cache.
+
+* Navigate to your project in the browser and perform 'view page source', you will see twig debugging in action.
+
